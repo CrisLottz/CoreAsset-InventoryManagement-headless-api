@@ -1,18 +1,46 @@
-<div align="center"> 
- 
-# CoreAsset — Inventory Management Headless API
+<p align="center">
+  <img src="docs/brand/coreasset_logo_512.png" alt="The CoreAsset logo: a striped box with an eye at the corner where its faces meet" width="140">
+</p>
 
-**Multi-Tenant Backend Engine for Asset Tracking, Identity Governance & Automated Compliance**
+<h1 align="center">CoreAsset — Inventory Management Headless API</h1>
 
-[![Python](https://img.shields.io/badge/Python-3.11-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
-[![Django](https://img.shields.io/badge/Django-5.2-092E20?style=for-the-badge&logo=django&logoColor=white)](https://www.djangoproject.com/)
-[![DRF](https://img.shields.io/badge/Django_REST_Framework-3.17-A30000?style=for-the-badge)](https://www.django-rest-framework.org/)
-[![PostgreSQL](https://img.shields.io/badge/PostgreSQL-15-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)](https://www.postgresql.org/)
-[![Redis](https://img.shields.io/badge/Redis-7-DC382D?style=for-the-badge&logo=redis&logoColor=white)](https://redis.io/)
-[![Docker](https://img.shields.io/badge/Docker-Compose-2496ED?style=for-the-badge&logo=docker&logoColor=white)](https://docs.docker.com/compose/)
-[![Swagger](https://img.shields.io/badge/OpenAPI-Swagger_UI-85EA2D?style=for-the-badge&logo=swagger&logoColor=black)](https://swagger.io/)
-[![Poetry](https://img.shields.io/badge/Poetry-Dependency_Mgmt-60A5FA?style=for-the-badge&logo=poetry&logoColor=white)](https://python-poetry.org/)
-[![License](https://img.shields.io/badge/License-Proprietary-EF4444?style=for-the-badge)](#)
+<p align="center">
+  <b>A multi-tenant backend for asset inventories.</b><br>
+  Asset tracking, identity governance and automated audit trails,<br>
+  served to the <a href="https://github.com/CrisLottz/CoreAsset-InventoryManagement-web-client">CoreAsset web client</a> or to any other.
+</p>
+
+<p align="center">
+  <img alt="license: proprietary" src="https://img.shields.io/badge/license-proprietary-8C1D33?style=flat-square">
+  <a href="#1-session-authentication-no-jwt"><img alt="auth: sessions, no JWT" src="https://img.shields.io/badge/auth-sessions%2C%20no%20JWT-8C1D33?style=flat-square"></a>
+  <a href="#api-documentation"><img alt="docs: Swagger UI" src="https://img.shields.io/badge/docs-Swagger%20UI-8C1D33?style=flat-square"></a>
+</p>
+
+<p align="center">
+  <a href="https://www.python.org"><img alt="Python" src="https://img.shields.io/badge/Python-2A2E35?style=for-the-badge&logo=python&logoColor=ECE7DC"></a>
+  <a href="https://www.djangoproject.com"><img alt="Django" src="https://img.shields.io/badge/Django-2A2E35?style=for-the-badge&logo=django&logoColor=ECE7DC"></a>
+  <a href="https://www.django-rest-framework.org"><img alt="Django REST Framework" src="https://img.shields.io/badge/Django%20REST%20Framework-2A2E35?style=for-the-badge"></a>
+  <a href="https://www.postgresql.org"><img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-2A2E35?style=for-the-badge&logo=postgresql&logoColor=ECE7DC"></a>
+  <br>
+  <a href="https://redis.io"><img alt="Redis" src="https://img.shields.io/badge/Redis-2A2E35?style=for-the-badge&logo=redis&logoColor=ECE7DC"></a>
+  <a href="https://docs.docker.com/compose/"><img alt="Docker" src="https://img.shields.io/badge/Docker-2A2E35?style=for-the-badge&logo=docker&logoColor=ECE7DC"></a>
+  <a href="https://swagger.io"><img alt="OpenAPI" src="https://img.shields.io/badge/OpenAPI-2A2E35?style=for-the-badge&logo=swagger&logoColor=ECE7DC"></a>
+  <a href="https://python-poetry.org"><img alt="Poetry" src="https://img.shields.io/badge/Poetry-2A2E35?style=for-the-badge&logo=poetry&logoColor=ECE7DC"></a>
+</p>
+
+<p align="center">
+  <a href="#docker-deployment-vps--production--local">Deployment</a> ·
+  <a href="#architecture--design-decisions">Architecture</a> ·
+  <a href="#security--compliance-standards">Security</a> ·
+  <a href="#api-reference">API reference</a> ·
+  <a href="CHANGELOG.md">Changelog</a>
+</p>
+
+<p align="center">
+  <b>English</b> · <a href="#tabla-de-contenidos">Español</a>
+</p>
+
+<div align="center">
 
 ---
 
@@ -42,7 +70,7 @@
 - [Security & Compliance Standards](#security--compliance-standards)
 - [Project Structure](#project-structure)
 - [Prerequisites](#prerequisites)
-- [Installation & Local Deployment](#installation--local-deployment)
+- [Docker Deployment (VPS / Production / Local)](#docker-deployment-vps--production--local)
 - [API Documentation](#api-documentation)
 - [API Reference](#api-reference)
   - [Authentication](#authentication)
@@ -601,21 +629,49 @@ All endpoints are versioned under `/api/v1/`. Authentication is managed via sess
 
 ---
 
+<p align="center">
+  <img src="docs/brand/coreasset_logo_512.png" alt="El logo de CoreAsset: una caja a franjas con un ojo en la esquina donde se juntan sus caras" width="140">
+</p>
+
+<h1 align="center">CoreAsset — Inventory Management Headless API</h1>
+
+<p align="center">
+  <b>Un backend multi-tenant para inventarios de activos.</b><br>
+  Rastreo de activos, gobernanza de identidades y auditoría automatizada,<br>
+  para el <a href="https://github.com/CrisLottz/CoreAsset-InventoryManagement-web-client">cliente web de CoreAsset</a> o cualquier otro.
+</p>
+
+<p align="center">
+  <img alt="licencia: propietaria" src="https://img.shields.io/badge/licencia-propietaria-8C1D33?style=flat-square">
+  <img alt="sesiones: sin JWT" src="https://img.shields.io/badge/sesiones-sin%20JWT-8C1D33?style=flat-square">
+  <a href="#documentación-de-la-api"><img alt="docs: Swagger UI" src="https://img.shields.io/badge/docs-Swagger%20UI-8C1D33?style=flat-square"></a>
+</p>
+
+<p align="center">
+  <a href="https://www.python.org"><img alt="Python" src="https://img.shields.io/badge/Python-2A2E35?style=for-the-badge&logo=python&logoColor=ECE7DC"></a>
+  <a href="https://www.djangoproject.com"><img alt="Django" src="https://img.shields.io/badge/Django-2A2E35?style=for-the-badge&logo=django&logoColor=ECE7DC"></a>
+  <a href="https://www.django-rest-framework.org"><img alt="Django REST Framework" src="https://img.shields.io/badge/Django%20REST%20Framework-2A2E35?style=for-the-badge"></a>
+  <a href="https://www.postgresql.org"><img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-2A2E35?style=for-the-badge&logo=postgresql&logoColor=ECE7DC"></a>
+  <br>
+  <a href="https://redis.io"><img alt="Redis" src="https://img.shields.io/badge/Redis-2A2E35?style=for-the-badge&logo=redis&logoColor=ECE7DC"></a>
+  <a href="https://docs.docker.com/compose/"><img alt="Docker" src="https://img.shields.io/badge/Docker-2A2E35?style=for-the-badge&logo=docker&logoColor=ECE7DC"></a>
+  <a href="https://swagger.io"><img alt="OpenAPI" src="https://img.shields.io/badge/OpenAPI-2A2E35?style=for-the-badge&logo=swagger&logoColor=ECE7DC"></a>
+  <a href="https://python-poetry.org"><img alt="Poetry" src="https://img.shields.io/badge/Poetry-2A2E35?style=for-the-badge&logo=poetry&logoColor=ECE7DC"></a>
+</p>
+
+<p align="center">
+  <a href="#instalación-y-despliegue-local">Despliegue</a> ·
+  <a href="#arquitectura-y-decisiones-de-diseño">Arquitectura</a> ·
+  <a href="#estándares-de-seguridad-y-cumplimiento">Seguridad</a> ·
+  <a href="#referencia-de-la-api">Referencia de la API</a> ·
+  <a href="CHANGELOG.md">Changelog (en inglés)</a>
+</p>
+
+<p align="center">
+  <a href="#table-of-contents">English</a> · <b>Español</b>
+</p>
+
 <div align="center">
-
-# CoreAsset — Inventory Management Headless API
-
-**Motor Backend Multi-Tenant para Rastreo de Activos, Gobernanza de Identidades y Cumplimiento Automatizado**
-
-[![Python](https://img.shields.io/badge/Python-3.11-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
-[![Django](https://img.shields.io/badge/Django-5.2-092E20?style=for-the-badge&logo=django&logoColor=white)](https://www.djangoproject.com/)
-[![DRF](https://img.shields.io/badge/Django_REST_Framework-3.17-A30000?style=for-the-badge)](https://www.django-rest-framework.org/)
-[![PostgreSQL](https://img.shields.io/badge/PostgreSQL-15-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)](https://www.postgresql.org/)
-[![Redis](https://img.shields.io/badge/Redis-7-DC382D?style=for-the-badge&logo=redis&logoColor=white)](https://redis.io/)
-[![Docker](https://img.shields.io/badge/Docker-Compose-2496ED?style=for-the-badge&logo=docker&logoColor=white)](https://docs.docker.com/compose/)
-[![Swagger](https://img.shields.io/badge/OpenAPI-Swagger_UI-85EA2D?style=for-the-badge&logo=swagger&logoColor=black)](https://swagger.io/)
-[![Poetry](https://img.shields.io/badge/Poetry-Gestión_Deps-60A5FA?style=for-the-badge&logo=poetry&logoColor=white)](https://python-poetry.org/)
-[![License](https://img.shields.io/badge/Licencia-Propietaria-EF4444?style=for-the-badge)](#)
 
 ---
 
@@ -642,7 +698,7 @@ All endpoints are versioned under `/api/v1/`. Authentication is managed via sess
   - [6. Blindaje de Seguridad — Mitigación Pickle RCE](#6-blindaje-de-seguridad--mitigación-pickle-rce)
   - [7. Motor de Cumplimiento — Middleware de Auditoría](#7-motor-de-cumplimiento--middleware-de-auditoría)
   - [8. Salvaguardas de Acciones Destructivas](#8-salvaguardas-de-acciones-destructivas)
-- [Estándares de Seguridad y Cumplimiento](#estandares-de-seguridad-y-cumplimiento)
+- [Estándares de Seguridad y Cumplimiento](#estándares-de-seguridad-y-cumplimiento)
 - [Estructura del Proyecto](#estructura-del-proyecto)
 - [Prerrequisitos](#prerrequisitos)
 - [Instalación y Despliegue Local](#instalación-y-despliegue-local)
@@ -651,9 +707,9 @@ All endpoints are versioned under `/api/v1/`. Authentication is managed via sess
   - [Autenticación](#autenticación)
   - [Gestión de Usuarios](#gestión-de-usuarios)
   - [Roles (RBAC)](#roles-rbac)
-  - [Empleados](#empleados)
+  - [Empleados (en inglés)](#employees)
   - [Inventario de Activos](#inventario-de-activos)
-  - [Ubicaciones](#ubicaciones)
+  - [Sedes (Locations)](#sedes-locations)
 - [Lista de Verificación para Producción](#lista-de-verificación-para-producción)
 
 ---
