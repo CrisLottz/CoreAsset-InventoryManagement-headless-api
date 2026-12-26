@@ -1227,3 +1227,27 @@ Todos los endpoints están versionados bajo `/api/v1/`. La autenticación se ges
 | **Red** | Todos los puertos Docker ya están vinculados a `127.0.0.1`. En producción, colocar detrás de un proxy inverso (Nginx/Caddy) exponiendo solo `443`. |
 | **Migraciones** | Todo DDL se ejecuta exclusivamente vía `python manage.py migrate`. Nunca ejecutar `ALTER TABLE` directo contra producción. |
 | **Dependencias** | `poetry.lock` fija cada dependencia transitiva. Usar `poetry install --no-root` en CI/CD para builds reproducibles. |
+
+---
+
+## Más proyectos
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://github.com/CrisLottz/app-walkthrough-skill"><img src="https://raw.githubusercontent.com/CrisLottz/app-walkthrough-skill/main/docs/brand/app-walkthrough-skill_social_preview.jpg" alt="App Walkthrough Skill"></a><br>
+      <a href="https://github.com/CrisLottz/app-walkthrough-skill"><b>App Walkthrough Skill</b></a><br>
+      Tu agente de IA graba un video demo narrado de tu app web.
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://github.com/CrisLottz/wayfinder"><img src="https://raw.githubusercontent.com/CrisLottz/wayfinder/main/docs/brand/wayfinder_social_preview.jpg" alt="Wayfinder"></a><br>
+      <a href="https://github.com/CrisLottz/wayfinder"><b>Wayfinder</b></a><br>
+      Un agente de voz local para Windows: pregúntale dónde está algo y te lo muestra.
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://github.com/CrisLottz/vaultscapes"><img src="https://raw.githubusercontent.com/CrisLottz/vaultscapes/main/docs/brand/vaultscapes_social_preview.jpg" alt="Vaultscapes"></a><br>
+      <a href="https://github.com/CrisLottz/vaultscapes"><b>Vaultscapes</b></a><br>
+      Tu vault de Obsidian como galaxia, cerebro o cuadro sinóptico.
+    </td>
+  </tr>
+</table>
